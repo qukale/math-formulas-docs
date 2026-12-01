@@ -17,3 +17,4 @@
 | `e39d3d7` | `test(square): add unit tests`    | Добавлены unit-тесты для квадрата       |
 | `dbbaf09` | `test(rectangle): add unit tests` | Добавлены unit-тесты для прямоугольника |
 | `ca737de` | `test(triangle): add unit tests`  | Добавлены unit-тесты для треугольника   |
+| `f10dd90` | `ci: add GitHub Actions workflow for unit tests` | Добавлен workflow для запуска тестов на Ubuntu и Windows |
