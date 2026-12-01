@@ -13,3 +13,7 @@
 | `db55424` | `docs: add solution overview`                          | Добавлено общее описание решения                 |
 | `5084ccf` | `docs: add functions description`                      | Добавлено описание функций с примерами           |
 | `48fd1a2` | `docs(readme): add README`                             | Добавлен корневой README                         |
+| `548ac5b` | `test(circle): add unit tests`    | Добавлены unit-тесты для круга          |
+| `e39d3d7` | `test(square): add unit tests`    | Добавлены unit-тесты для квадрата       |
+| `dbbaf09` | `test(rectangle): add unit tests` | Добавлены unit-тесты для прямоугольника |
+| `ca737de` | `test(triangle): add unit tests`  | Добавлены unit-тесты для треугольника   |
